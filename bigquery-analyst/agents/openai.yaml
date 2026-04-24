@@ -1,0 +1,4 @@
+interface:
+  display_name: "BigQuery Analyst"
+  short_description: "Answer warehouse questions with BigQuery"
+  default_prompt: "Use $bigquery-analyst to answer a business question against BigQuery using the available schema and metric docs."
